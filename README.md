@@ -894,6 +894,7 @@ OpenAI Connectors are first-party data integrations that let ChatGPT access serv
 - [Sensitive Skin](https://chatgpt.com/apps/sensitive-skin) - Skincare for sensitive skin discovery. *Use case: Find sensitivity-friendly skincare products by ingredient and condition.*
 - [SkinKnowledgeBase](https://chatgpt.com/apps/skinknowledgebase/asdk_app_6a236f34c44481918d60669a230ba895) - Answer skincare questions. *Use case: Ask skincare questions and get guidance on ingredients and routines.*
 - [Sleep Cycle](https://sleepcycle.com) - Sleep tracking and smart alarm. *Use case: Track sleep stages and wake during light sleep with relaxing sounds.*
+- [Titan](https://chatgpt.com/apps/titan/asdk_app_6ad1ee97bb1c81918248fc526a697871) - Gym program and calorie tracker. *Use case: ChatGPT builds your workout program and logs your meals with calories and macros; you log your sets in the Titan app.*
 - [Trash Panda - Food Scanner](https://chatgpt.com/apps/trash-panda) - Food ingredient scanner. *Use case: Decode food labels and ingredients for additives and allergens.*
 - [Unni](https://chatgpt.com/apps/unni/asdk_app_6a222b08034c8191971de848048156c5) - Research cosmetic procedures and clinics. *Use case: Explore cosmetic and medical procedures and compare clinics before booking.*
 - [WeightWatchers](https://www.ww.com) - WW weight loss program and recipes. *Use case: Find GLP-1-friendly recipes and Points-tracked meals.*
